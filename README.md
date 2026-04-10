@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Ahmed
+# 👋 Hi, I'm nida
 
 ## 🧠 About Me
 I'm a **Data Science Engineer** passionate about turning raw data into meaningful insights and robust machine learning solutions.  
